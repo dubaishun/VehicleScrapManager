@@ -32,8 +32,8 @@ except ImportError:
         sys.exit()
 
 # 百度云OCR API配置 - 请替换为您自己的API密钥
-API_KEY = "UtTsgoQfBPQ8lLNCEZmAhEz9"
-SECRET_KEY = "zQkztFw78hXaczf6gMrEQhRI4PBocnD8"
+API_KEY = "UtTsgoQfBPQ8lLNCEZmAhEAB"
+SECRET_KEY = "zQkztFw78hXaczf6gMrEQhRI4PBocnAB"
 class BaiduPlateRecognizer:
     """百度车牌识别专用类"""
     def __init__(self):
